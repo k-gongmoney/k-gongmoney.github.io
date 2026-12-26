@@ -1,0 +1,22 @@
+{
+ "name": "2027 일반직 공무원 자동 연말정산 가계부",
+ "short_name": "공무원 가계부",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f2f4f6",
+ "theme_color": "#f2f4f6",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}
